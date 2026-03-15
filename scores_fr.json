@@ -1,0 +1,782 @@
+[
+  {
+    "slug": "comptables-auditeurs",
+    "title": "Comptables et auditeurs",
+    "exposure": 8,
+    "rationale": "La comptabilité est un métier fondamentalement numérique, centré sur l'analyse de données, la conformité réglementaire et le reporting. L'IA et l'automatisation des processus robotiques transforment rapidement les tâches de saisie, de rapprochement et de reporting, bien que le conseil stratégique et l'audit complexe nécessitent encore un jugement humain."
+  },
+  {
+    "slug": "developpeurs-informatiques",
+    "title": "Développeurs informatiques",
+    "exposure": 9,
+    "rationale": "Le développement informatique est entièrement numérique : écriture de code, débogage, conception d'architectures logicielles. L'IA générative de code (assistants de programmation) transforme profondément la productivité des développeurs, bien que la conception système et la compréhension des besoins métier restent des compétences humaines essentielles."
+  },
+  {
+    "slug": "infirmiers-soins-generaux",
+    "title": "Infirmiers en soins généraux",
+    "exposure": 3,
+    "rationale": "Le métier d'infirmier requiert une présence physique constante auprès des patients, des gestes techniques de soin et une forte dimension relationnelle. L'IA peut aider à la surveillance des constantes et à l'aide à la décision clinique, mais le cœur du métier reste un travail humain de proximité."
+  },
+  {
+    "slug": "enseignants-secondaire",
+    "title": "Enseignants du secondaire",
+    "exposure": 6,
+    "rationale": "L'enseignement combine travail de préparation numérique (cours, évaluations) et interaction humaine en classe. L'IA peut personnaliser les parcours d'apprentissage et automatiser la correction, mais la gestion de classe, la motivation des élèves et la transmission de valeurs restent fondamentalement humaines."
+  },
+  {
+    "slug": "medecins-generalistes",
+    "title": "Médecins généralistes",
+    "exposure": 5,
+    "rationale": "La médecine générale mêle examen clinique physique, diagnostic et relation thérapeutique. L'IA peut améliorer le diagnostic, l'analyse d'imagerie et la prescription, mais la consultation médicale requiert une présence humaine, de l'empathie et un jugement clinique global."
+  },
+  {
+    "slug": "avocats",
+    "title": "Avocats",
+    "exposure": 7,
+    "rationale": "Le travail juridique est largement numérique : recherche de jurisprudence, rédaction d'actes, analyse de contrats. L'IA accélère considérablement ces tâches. Cependant, la plaidoirie, la négociation et le conseil stratégique nécessitent des compétences relationnelles et un jugement humain."
+  },
+  {
+    "slug": "agents-immobiliers",
+    "title": "Agents immobiliers",
+    "exposure": 7,
+    "rationale": "L'estimation de biens, la recherche de mandats et la mise en relation acheteurs/vendeurs sont des tâches de plus en plus automatisables. Les plateformes numériques et l'IA peuvent remplacer une grande partie du travail d'intermédiation, bien que la visite physique et la négociation restent importantes."
+  },
+  {
+    "slug": "electriciens-batiment",
+    "title": "Électriciens du bâtiment",
+    "exposure": 2,
+    "rationale": "Le métier d'électricien nécessite une intervention physique sur site dans des environnements variés et imprévisibles. L'IA peut aider à la planification et au diagnostic, mais l'installation, le câblage et le dépannage restent des tâches manuelles nécessitant dextérité et expertise terrain."
+  },
+  {
+    "slug": "plombiers-chauffagistes",
+    "title": "Plombiers et chauffagistes",
+    "exposure": 2,
+    "rationale": "Métier essentiellement manuel nécessitant une intervention physique sur des installations variées. L'IA peut aider au diagnostic de pannes, mais l'installation, la réparation et le dépannage d'urgence restent des activités purement humaines et physiques."
+  },
+  {
+    "slug": "cuisiniers",
+    "title": "Cuisiniers",
+    "exposure": 2,
+    "rationale": "La cuisine est un travail essentiellement physique et sensoriel : préparation, cuisson, dressage. L'IA peut suggérer des recettes ou optimiser les approvisionnements, mais le geste culinaire, la créativité gustative et la gestion du service en temps réel restent profondément humains."
+  },
+  {
+    "slug": "serveurs-restauration",
+    "title": "Serveurs en restauration",
+    "exposure": 3,
+    "rationale": "Le service en restauration est un métier de contact humain et de présence physique. Les bornes de commande et l'IA peuvent automatiser la prise de commande, mais le service à table, le conseil et l'accueil des clients restent des activités interpersonnelles difficiles à automatiser."
+  },
+  {
+    "slug": "aides-soignants",
+    "title": "Aides-soignants",
+    "exposure": 2,
+    "rationale": "Les aides-soignants effectuent des soins d'hygiène et de confort qui nécessitent une présence physique constante et une grande attention aux patients. L'IA peut aider à la planification des soins, mais le cœur du métier — toilette, aide au repas, mobilisation — est irremplaçable par la technologie."
+  },
+  {
+    "slug": "pharmaciens",
+    "title": "Pharmaciens",
+    "exposure": 6,
+    "rationale": "La pharmacie combine dispensation physique de médicaments et travail numérique (vérification d'interactions, gestion de stock). L'IA peut automatiser la vérification des ordonnances et le conseil personnalisé, mais la délivrance, le conseil en officine et la pharmacovigilance restent des activités mixtes."
+  },
+  {
+    "slug": "conducteurs-travaux",
+    "title": "Conducteurs de travaux",
+    "exposure": 4,
+    "rationale": "Le conducteur de travaux combine gestion de projet numérique et supervision de chantier sur le terrain. L'IA peut optimiser la planification, le BIM et la gestion budgétaire, mais la coordination des équipes et les visites de chantier nécessitent une présence physique."
+  },
+  {
+    "slug": "macons",
+    "title": "Maçons",
+    "exposure": 1,
+    "rationale": "La maçonnerie est un métier entièrement physique dans des environnements de chantier variés. Malgré les progrès de la robotique, la construction en maçonnerie requiert une expertise manuelle et une adaptabilité que l'IA ne peut pas remplacer."
+  },
+  {
+    "slug": "administrateurs-systemes",
+    "title": "Administrateurs de systèmes informatiques",
+    "exposure": 7,
+    "rationale": "L'administration systèmes est un métier numérique par essence. L'automatisation (IaC, scripts, monitoring IA) remplace de nombreuses tâches récurrentes. Les outils d'IA permettent le diagnostic automatique et la résolution de problèmes, réduisant le besoin en effectifs."
+  },
+  {
+    "slug": "analystes-donnees",
+    "title": "Analystes de données",
+    "exposure": 9,
+    "rationale": "L'analyse de données est entièrement numérique : extraction, nettoyage, visualisation, modélisation. L'IA générative peut désormais produire des analyses, des graphiques et des rapports à partir de requêtes en langage naturel, transformant profondément le métier."
+  },
+  {
+    "slug": "graphistes-designers",
+    "title": "Graphistes et designers visuels",
+    "exposure": 8,
+    "rationale": "Le design graphique est entièrement numérique et centré sur la production visuelle — exactement le domaine où l'IA générative (génération d'images, retouche automatique, mise en page) excelle. Les designers doivent évoluer vers la direction artistique et la stratégie de marque."
+  },
+  {
+    "slug": "journalistes",
+    "title": "Journalistes",
+    "exposure": 7,
+    "rationale": "Le journalisme est un travail principalement numérique : recherche, rédaction, publication. L'IA peut générer des articles, résumer des informations et analyser des données. Le journalisme d'investigation, le terrain et l'éthique éditoriale restent des compétences humaines essentielles."
+  },
+  {
+    "slug": "traducteurs-interpretes",
+    "title": "Traducteurs et interprètes",
+    "exposure": 9,
+    "rationale": "La traduction est l'un des domaines les plus directement impactés par l'IA. Les outils de traduction automatique neuronale atteignent désormais une qualité élevée pour de nombreuses paires de langues. Seule la traduction littéraire et l'interprétation simultanée de haut niveau conservent une forte valeur humaine."
+  },
+  {
+    "slug": "agents-entretien-locaux",
+    "title": "Agents d'entretien de locaux",
+    "exposure": 1,
+    "rationale": "L'entretien de locaux est un travail entièrement physique dans des environnements variés. Malgré les robots aspirateurs et laveurs, le nettoyage complet de bâtiments nécessite une intervention humaine adaptable et polyvalente."
+  },
+  {
+    "slug": "responsables-rh",
+    "title": "Responsables des ressources humaines",
+    "exposure": 6,
+    "rationale": "Les RH combinent travail administratif numérique (paie, contrats, reporting social) et gestion humaine (entretiens, négociations, accompagnement). L'IA automatise le tri de CV, l'analyse prédictive du turnover et les tâches administratives, mais la dimension relationnelle reste centrale."
+  },
+  {
+    "slug": "secretaires-assistants-admin",
+    "title": "Secrétaires et assistants administratifs",
+    "exposure": 9,
+    "rationale": "Le secrétariat est un métier numérique de traitement d'information : courrier, agenda, classement, comptes-rendus. L'IA générative et les outils d'automatisation peuvent réaliser la quasi-totalité de ces tâches, entraînant une restructuration majeure du métier."
+  },
+  {
+    "slug": "vendeurs-magasin",
+    "title": "Vendeurs en magasin",
+    "exposure": 4,
+    "rationale": "La vente en magasin mêle présence physique, conseil client et gestion de stock. Le e-commerce et les outils IA (recommandations, chatbots) réduisent le besoin en vendeurs physiques, mais l'expérience en boutique et le conseil personnalisé conservent leur valeur."
+  },
+  {
+    "slug": "responsables-commerciaux",
+    "title": "Responsables commerciaux",
+    "exposure": 6,
+    "rationale": "Le management commercial combine pilotage numérique (CRM, analyses, prévisions) et relations humaines (négociation, motivation d'équipe). L'IA améliore le ciblage et la prévision des ventes, mais la stratégie et le management restent des compétences humaines."
+  },
+  {
+    "slug": "techniciens-maintenance-industrielle",
+    "title": "Techniciens de maintenance industrielle",
+    "exposure": 3,
+    "rationale": "La maintenance industrielle nécessite une intervention physique sur des machines et équipements variés. L'IA permet la maintenance prédictive et le diagnostic assisté, mais le dépannage, la réparation et les interventions d'urgence restent des tâches manuelles."
+  },
+  {
+    "slug": "conducteurs-routiers",
+    "title": "Conducteurs routiers de marchandises",
+    "exposure": 5,
+    "rationale": "Le transport routier est à la croisée des chemins : la conduite autonome progresse rapidement et pourrait transformer le métier. Cependant, les contraintes réglementaires, la gestion du chargement et les livraisons en milieu urbain nécessitent encore une présence humaine pour plusieurs années."
+  },
+  {
+    "slug": "magasiniers-preparateurs",
+    "title": "Magasiniers et préparateurs de commandes",
+    "exposure": 5,
+    "rationale": "La logistique d'entrepôt est de plus en plus automatisée (robots de picking, systèmes de tri automatique). L'IA optimise les flux et les emplacements, mais de nombreux entrepôts restent partiellement manuels, notamment pour les produits non standards."
+  },
+  {
+    "slug": "agriculteurs-eleveurs",
+    "title": "Agriculteurs et éleveurs",
+    "exposure": 3,
+    "rationale": "L'agriculture est un métier physique de plein air, mais l'agriculture de précision, les drones et les capteurs IA transforment la gestion des cultures. L'élevage et le travail de la terre restent largement manuels, bien que l'IA aide à l'optimisation des rendements."
+  },
+  {
+    "slug": "architectes",
+    "title": "Architectes",
+    "exposure": 7,
+    "rationale": "L'architecture est de plus en plus numérique (CAO, BIM, rendu 3D) et l'IA générative peut produire des plans, des rendus et des optimisations structurelles. Cependant, la créativité architecturale, le dialogue avec les clients et la supervision de chantier restent humains."
+  },
+  {
+    "slug": "ingenieurs-mecanique",
+    "title": "Ingénieurs en mécanique",
+    "exposure": 6,
+    "rationale": "L'ingénierie mécanique combine conception assistée par ordinateur et expertise terrain. L'IA améliore la simulation, l'optimisation topologique et la conception générative, mais la compréhension des contraintes physiques et la validation restent des compétences humaines."
+  },
+  {
+    "slug": "techniciens-laboratoire",
+    "title": "Techniciens de laboratoire",
+    "exposure": 5,
+    "rationale": "Le travail en laboratoire mêle manipulations physiques et analyse de données. L'IA accélère l'interprétation des résultats et l'automatisation des analyses, mais la préparation des échantillons et la gestion des équipements restent des tâches manuelles."
+  },
+  {
+    "slug": "kinesitherapeutes",
+    "title": "Kinésithérapeutes",
+    "exposure": 2,
+    "rationale": "La kinésithérapie est un métier fondamentalement physique de contact avec le patient. Le kinésithérapeute utilise ses mains pour évaluer et traiter. L'IA peut aider au diagnostic et au suivi, mais les techniques manuelles et la relation thérapeutique restent irremplaçables."
+  },
+  {
+    "slug": "pompiers",
+    "title": "Pompiers",
+    "exposure": 2,
+    "rationale": "Le métier de pompier est entièrement physique et opérationnel, dans des environnements dangereux et imprévisibles. L'IA peut aider à la prévision des risques et à la coordination, mais l'intervention sur le terrain est irremplaçable par la technologie."
+  },
+  {
+    "slug": "policiers",
+    "title": "Policiers",
+    "exposure": 4,
+    "rationale": "Le travail policier combine présence physique sur le terrain et travail d'investigation numérique. L'IA améliore la vidéosurveillance, l'analyse de données criminelles et la prédiction, mais la patrouille, l'interpellation et l'enquête de terrain restent humaines."
+  },
+  {
+    "slug": "educateurs-specialises",
+    "title": "Éducateurs spécialisés",
+    "exposure": 3,
+    "rationale": "L'éducation spécialisée est un métier de relation humaine intense auprès de publics vulnérables. L'IA peut aider au suivi administratif et à la documentation, mais l'accompagnement éducatif, la médiation et le lien de confiance sont fondamentalement interpersonnels."
+  },
+  {
+    "slug": "travailleurs-sociaux",
+    "title": "Travailleurs sociaux",
+    "exposure": 3,
+    "rationale": "Le travail social repose sur la relation d'aide, les visites à domicile et l'accompagnement individuel. L'IA peut automatiser les démarches administratives et le reporting, mais l'évaluation des situations sociales et l'accompagnement humain restent essentiels."
+  },
+  {
+    "slug": "directeurs-etablissement",
+    "title": "Directeurs d'établissement",
+    "exposure": 5,
+    "rationale": "La direction d'établissement combine management humain, stratégie et gestion administrative. L'IA aide au reporting, à l'analyse financière et à la planification, mais le leadership, la gestion d'équipe et la représentation restent des compétences humaines."
+  },
+  {
+    "slug": "responsables-logistique",
+    "title": "Responsables logistique",
+    "exposure": 6,
+    "rationale": "La logistique est de plus en plus numérique et pilotée par les données. L'IA optimise les flux, prévoit la demande et automatise la planification. Cependant, la gestion des imprévus, les relations fournisseurs et la supervision opérationnelle restent humaines."
+  },
+  {
+    "slug": "chefs-projet-informatique",
+    "title": "Chefs de projet informatique",
+    "exposure": 7,
+    "rationale": "La gestion de projet IT est largement numérique : planification, suivi, reporting, coordination. L'IA peut automatiser le suivi de projet, la détection de risques et la documentation. Le leadership d'équipe et la communication client restent des atouts humains."
+  },
+  {
+    "slug": "conseillers-bancaires",
+    "title": "Conseillers bancaires",
+    "exposure": 8,
+    "rationale": "Le conseil bancaire est fortement impacté par la digitalisation et l'IA : les chatbots, les algorithmes de scoring et les applications bancaires remplacent de nombreuses interactions en agence. Seul le conseil patrimonial complexe et la relation de confiance conservent une dimension humaine forte."
+  },
+  {
+    "slug": "agents-assurance",
+    "title": "Agents d'assurance",
+    "exposure": 7,
+    "rationale": "L'assurance est un secteur numérique par nature : tarification, souscription et gestion de sinistres sont de plus en plus automatisées par l'IA. Les comparateurs en ligne réduisent le rôle d'intermédiation, bien que le conseil personnalisé pour les risques complexes reste humain."
+  },
+  {
+    "slug": "boulangers-patissiers",
+    "title": "Boulangers et pâtissiers",
+    "exposure": 1,
+    "rationale": "La boulangerie-pâtisserie est un métier artisanal et physique : pétrissage, façonnage, cuisson. L'IA peut aider à la gestion des stocks et à l'optimisation des recettes, mais le savoir-faire manuel et la créativité gustative sont irremplaçables."
+  },
+  {
+    "slug": "bouchers-charcutiers",
+    "title": "Bouchers et charcutiers",
+    "exposure": 1,
+    "rationale": "La boucherie-charcuterie est un métier entièrement manuel : découpe, préparation, transformation. L'IA n'a que peu d'impact sur ces gestes techniques qui nécessitent une expertise artisanale et un contact direct avec le produit."
+  },
+  {
+    "slug": "caissiers-libre-service",
+    "title": "Caissiers et employés de libre-service",
+    "exposure": 8,
+    "rationale": "Le métier de caissier est directement menacé par les caisses automatiques, le paiement sans contact et les magasins automatisés. La mise en rayon est partiellement automatisable. L'IA et la robotique réduisent drastiquement les besoins en personnel en grande distribution."
+  },
+  {
+    "slug": "operateurs-production",
+    "title": "Opérateurs de production industrielle",
+    "exposure": 5,
+    "rationale": "La production industrielle est de plus en plus automatisée (robots industriels, cobots). L'IA pilote les lignes de production et optimise la qualité. Cependant, de nombreuses tâches de surveillance, de réglage et d'intervention restent manuelles."
+  },
+  {
+    "slug": "soudeurs",
+    "title": "Soudeurs",
+    "exposure": 4,
+    "rationale": "La soudure industrielle est partiellement automatisable par les robots soudeurs, mais de nombreux travaux de soudure (maintenance, chantier, pièces uniques) nécessitent une expertise manuelle. L'IA améliore le contrôle qualité des soudures."
+  },
+  {
+    "slug": "mecaniciens-automobiles",
+    "title": "Mécaniciens automobiles",
+    "exposure": 3,
+    "rationale": "La mécanique automobile est un métier physique de diagnostic et de réparation. L'IA aide au diagnostic via les systèmes embarqués, mais la réparation, le remplacement de pièces et l'entretien restent des interventions manuelles sur des véhicules physiques."
+  },
+  {
+    "slug": "coiffeurs",
+    "title": "Coiffeurs",
+    "exposure": 1,
+    "rationale": "La coiffure est un métier entièrement manuel et interpersonnel : coupe, coloration, coiffage. L'IA peut suggérer des coupes via des simulations, mais le geste technique et la relation client sont profondément humains et physiques."
+  },
+  {
+    "slug": "estheticiens",
+    "title": "Esthéticiens",
+    "exposure": 1,
+    "rationale": "L'esthétique est un métier de soin corporel qui nécessite un contact physique direct et une expertise manuelle. L'IA peut aider au diagnostic de peau, mais les soins, massages et traitements esthétiques restent irremplaçables par la technologie."
+  },
+  {
+    "slug": "experts-comptables",
+    "title": "Experts-comptables",
+    "exposure": 8,
+    "rationale": "L'expertise comptable est un travail numérique d'analyse financière, de certification des comptes et de conseil fiscal. L'IA automatise la tenue de comptes, la révision et le reporting. Le conseil stratégique et la certification légale restent des activités à valeur ajoutée humaine."
+  },
+  {
+    "slug": "controleurs-gestion",
+    "title": "Contrôleurs de gestion",
+    "exposure": 8,
+    "rationale": "Le contrôle de gestion est entièrement numérique : tableaux de bord, analyse des écarts, prévisions budgétaires. L'IA automatise la collecte, l'analyse et la production de reportings, réduisant significativement le besoin en effectifs pour les tâches récurrentes."
+  },
+  {
+    "slug": "charges-communication",
+    "title": "Chargés de communication",
+    "exposure": 7,
+    "rationale": "La communication est un métier numérique : rédaction de contenus, gestion des réseaux sociaux, relations presse. L'IA générative produit des textes, des visuels et des stratégies de communication, bien que la créativité stratégique et les relations humaines restent importantes."
+  },
+  {
+    "slug": "webmasters-community-managers",
+    "title": "Webmasters et community managers",
+    "exposure": 7,
+    "rationale": "La gestion web et communautaire est entièrement numérique. L'IA peut générer du contenu, analyser les métriques et même répondre aux commentaires. La stratégie éditoriale, la gestion de crise et l'authenticité de la voix de marque restent des compétences humaines."
+  },
+  {
+    "slug": "chirurgiens-dentistes",
+    "title": "Chirurgiens-dentistes",
+    "exposure": 4,
+    "rationale": "La chirurgie dentaire combine gestes techniques précis en bouche et diagnostic. L'IA améliore l'imagerie dentaire, la planification des traitements et la conception de prothèses (CFAO), mais l'intervention clinique reste un acte physique nécessitant une expertise manuelle."
+  },
+  {
+    "slug": "sages-femmes",
+    "title": "Sages-femmes",
+    "exposure": 3,
+    "rationale": "Le métier de sage-femme est centré sur le suivi de grossesse et l'accouchement, nécessitant une présence physique et un contact humain essentiel. L'IA peut aider au monitoring fœtal et à la détection de complications, mais l'accompagnement reste profondément humain."
+  },
+  {
+    "slug": "veterinaires",
+    "title": "Vétérinaires",
+    "exposure": 4,
+    "rationale": "La médecine vétérinaire combine examen clinique d'animaux, chirurgie et diagnostic. L'IA améliore l'imagerie et l'aide au diagnostic, mais l'examen physique, les interventions chirurgicales et la relation avec les propriétaires d'animaux restent des activités humaines."
+  },
+  {
+    "slug": "paysagistes-jardiniers",
+    "title": "Paysagistes et jardiniers",
+    "exposure": 1,
+    "rationale": "Le jardinage et l'aménagement paysager sont des métiers entièrement physiques en extérieur. L'IA peut aider à la conception paysagère, mais la plantation, la taille, l'entretien et les travaux de terrassement restent des activités manuelles."
+  },
+  {
+    "slug": "agents-securite",
+    "title": "Agents de sécurité",
+    "exposure": 4,
+    "rationale": "La sécurité combine surveillance physique et technologique. L'IA améliore la vidéosurveillance, la détection d'intrusion et l'analyse de comportements suspects, mais la présence dissuasive, l'intervention et le contrôle d'accès restent des tâches humaines."
+  },
+  {
+    "slug": "conducteurs-bus-tramway",
+    "title": "Conducteurs de bus et tramway",
+    "exposure": 5,
+    "rationale": "Le transport en commun est un secteur où la conduite autonome progresse (tramways automatiques, navettes autonomes). L'IA pourrait transformer le métier, mais les contraintes de sécurité, la gestion des passagers et l'environnement urbain complexe freinent le remplacement complet."
+  },
+  {
+    "slug": "techniciens-informatique",
+    "title": "Techniciens en informatique",
+    "exposure": 5,
+    "rationale": "Le support informatique combine interventions physiques (matériel) et diagnostic logiciel. L'IA améliore le diagnostic et la résolution automatique de problèmes courants (chatbots IT, scripts de réparation), mais les interventions matérielles et les situations complexes restent humaines."
+  },
+  {
+    "slug": "data-scientists",
+    "title": "Data scientists",
+    "exposure": 8,
+    "rationale": "La data science est un métier entièrement numérique d'analyse avancée. L'IA automatise de plus en plus les étapes de feature engineering, de sélection de modèles et de mise en production (AutoML). Les compétences en formulation de problèmes et en interprétation restent cependant essentielles."
+  },
+  {
+    "slug": "ingenieurs-cybersecurite",
+    "title": "Ingénieurs en cybersécurité",
+    "exposure": 6,
+    "rationale": "La cybersécurité est un domaine numérique où l'IA est à la fois outil et menace. L'IA automatise la détection d'intrusions et l'analyse de vulnérabilités, mais les attaques deviennent aussi plus sophistiquées, créant une demande constante pour l'expertise humaine en sécurité."
+  },
+  {
+    "slug": "enseignants-primaire",
+    "title": "Enseignants du primaire (professeurs des écoles)",
+    "exposure": 5,
+    "rationale": "L'enseignement primaire est centré sur l'accompagnement des jeunes enfants dans leurs apprentissages fondamentaux. L'IA peut personnaliser les exercices et aider à la préparation, mais l'éducation des enfants requiert présence, patience, et compétences relationnelles irremplaçables."
+  },
+  {
+    "slug": "professeurs-universite",
+    "title": "Professeurs d'université et chercheurs",
+    "exposure": 6,
+    "rationale": "La recherche et l'enseignement supérieur sont des activités largement numériques. L'IA transforme la recherche bibliographique, l'analyse de données et la rédaction scientifique. Cependant, l'innovation conceptuelle, l'encadrement doctoral et la direction de recherche restent humains."
+  },
+  {
+    "slug": "formateurs-professionnels",
+    "title": "Formateurs professionnels",
+    "exposure": 6,
+    "rationale": "La formation professionnelle combine contenu pédagogique numérique et animation en présentiel. L'IA peut produire du contenu de formation, des quiz et des parcours personnalisés, mais l'animation de groupe et la transmission d'expérience métier restent des compétences humaines."
+  },
+  {
+    "slug": "assistants-maternels",
+    "title": "Assistants maternels et auxiliaires de puériculture",
+    "exposure": 1,
+    "rationale": "La garde d'enfants est un métier de soin physique et affectif auprès des tout-petits. L'IA n'a pratiquement aucun impact sur les soins quotidiens (repas, change, éveil, sécurité) qui nécessitent une présence humaine constante et bienveillante."
+  },
+  {
+    "slug": "aides-domicile",
+    "title": "Aides à domicile",
+    "exposure": 1,
+    "rationale": "L'aide à domicile est un métier physique et relationnel auprès de personnes dépendantes. Les tâches — ménage, préparation de repas, aide à la toilette, compagnie — nécessitent une présence humaine adaptable à chaque domicile et chaque personne."
+  },
+  {
+    "slug": "directeurs-marketing",
+    "title": "Directeurs marketing",
+    "exposure": 7,
+    "rationale": "Le marketing est un domaine de plus en plus numérique et piloté par les données. L'IA transforme le ciblage publicitaire, l'analyse de marché et la création de contenu. La stratégie de marque et le leadership restent des compétences humaines, mais la productivité augmente fortement."
+  },
+  {
+    "slug": "redacteurs-web",
+    "title": "Rédacteurs web et copywriters",
+    "exposure": 9,
+    "rationale": "La rédaction web est l'un des métiers les plus directement exposés à l'IA générative. Les modèles de langage produisent des textes SEO, des descriptions de produits et des articles à une vitesse et un coût inégalés. Seule la rédaction de haute qualité et le journalisme de fond conservent une valeur humaine."
+  },
+  {
+    "slug": "actuaires",
+    "title": "Actuaires",
+    "exposure": 8,
+    "rationale": "Le travail actuariel est fondamentalement numérique : modélisation statistique, analyse de risques, calculs de provisions. L'IA et le machine learning excellent dans ces domaines. Le jugement expert et la réglementation freinent l'automatisation complète, mais la productivité est transformée."
+  },
+  {
+    "slug": "notaires",
+    "title": "Notaires",
+    "exposure": 6,
+    "rationale": "Le notariat combine rédaction d'actes juridiques (numérique) et rôle d'officier public (présence physique). L'IA peut automatiser la rédaction d'actes standards et la vérification réglementaire, mais l'authentification, le conseil et la réception des actes restent des actes humains réglementés."
+  },
+  {
+    "slug": "commissaires-justice",
+    "title": "Huissiers de justice (commissaires de justice)",
+    "exposure": 5,
+    "rationale": "Le métier de commissaire de justice combine signification physique d'actes, constats sur le terrain et travail juridique numérique. L'IA peut aider à la rédaction et à la gestion des dossiers, mais les déplacements et les actes physiques restent essentiels."
+  },
+  {
+    "slug": "conducteurs-engins-chantier",
+    "title": "Conducteurs d'engins de chantier",
+    "exposure": 3,
+    "rationale": "La conduite d'engins de chantier est un métier physique nécessitant la manipulation de machines lourdes dans des environnements variés. L'IA et le guidage GPS améliorent la précision, mais la conduite en conditions réelles reste une activité humaine."
+  },
+  {
+    "slug": "peintres-batiment",
+    "title": "Peintres en bâtiment",
+    "exposure": 1,
+    "rationale": "La peinture en bâtiment est un travail entièrement manuel en environnement de chantier. L'IA n'a essentiellement aucun impact direct sur les gestes de préparation des surfaces, d'application de peinture et de finitions."
+  },
+  {
+    "slug": "couvreurs-charpentiers",
+    "title": "Couvreurs et charpentiers",
+    "exposure": 1,
+    "rationale": "Ces métiers sont entièrement physiques et exercés en hauteur dans des conditions variées. La conception assistée par ordinateur aide à la planification, mais la pose de charpentes et de couvertures reste un travail manuel irremplaçable."
+  },
+  {
+    "slug": "receptionnistes-hoteliers",
+    "title": "Réceptionnistes hôteliers",
+    "exposure": 7,
+    "rationale": "La réception hôtelière est fortement impactée par les bornes d'enregistrement automatiques, les chatbots de réservation et les applications de conciergerie IA. L'accueil humain conserve sa valeur dans le segment haut de gamme, mais les tâches administratives sont largement automatisables."
+  },
+  {
+    "slug": "guides-touristiques",
+    "title": "Guides touristiques et animateurs",
+    "exposure": 5,
+    "rationale": "Le guidage touristique combine présence physique sur les sites et transmission de connaissances. Les audio-guides IA et les applications de réalité augmentée peuvent remplacer certaines fonctions, mais l'interaction humaine et l'adaptation au groupe restent des atouts."
+  },
+  {
+    "slug": "techniciens-environnement",
+    "title": "Techniciens de l'environnement",
+    "exposure": 4,
+    "rationale": "Le métier combine relevés de terrain et analyse de données environnementales. L'IA améliore le traitement des données (qualité de l'air, biodiversité), mais les prélèvements, les inspections de sites et la sensibilisation restent des activités de terrain."
+  },
+  {
+    "slug": "ingenieurs-energie",
+    "title": "Ingénieurs en énergie",
+    "exposure": 6,
+    "rationale": "L'ingénierie énergétique mêle conception numérique, simulation et supervision d'installations. L'IA optimise les réseaux énergétiques et la production, mais la conception de projets, les études de faisabilité et la gestion de sites restent des activités nécessitant une expertise humaine."
+  },
+  {
+    "slug": "techniciens-chauffage-clim",
+    "title": "Techniciens de maintenance en chauffage et climatisation",
+    "exposure": 2,
+    "rationale": "L'installation et la maintenance de systèmes CVC sont des métiers manuels d'intervention sur site. L'IA aide au diagnostic à distance et à la maintenance prédictive, mais le dépannage, l'installation et la mise en service restent des interventions physiques."
+  },
+  {
+    "slug": "opticiens-lunetiers",
+    "title": "Opticiens-lunetiers",
+    "exposure": 4,
+    "rationale": "L'optique combine expertise technique (mesures, ajustements) et conseil commercial. L'IA peut améliorer les mesures automatisées et la vente en ligne de lunettes, mais l'ajustement, le conseil et les examens visuels restent des activités nécessitant une présence humaine."
+  },
+  {
+    "slug": "psychologues",
+    "title": "Psychologues",
+    "exposure": 4,
+    "rationale": "La psychologie clinique est fondée sur la relation thérapeutique et l'écoute active. L'IA peut aider au screening, aux tests psychométriques et au suivi, mais la thérapie elle-même repose sur une relation humaine de confiance et d'empathie qui ne peut être automatisée."
+  },
+  {
+    "slug": "ergotherapeutes",
+    "title": "Ergothérapeutes",
+    "exposure": 2,
+    "rationale": "L'ergothérapie est un métier de rééducation physique et d'adaptation de l'environnement du patient. L'IA peut aider à la planification des séances, mais les exercices de rééducation, l'adaptation du matériel et l'accompagnement du patient sont des activités manuelles et relationnelles."
+  },
+  {
+    "slug": "orthophonistes",
+    "title": "Orthophonistes",
+    "exposure": 4,
+    "rationale": "L'orthophonie combine diagnostic des troubles du langage et rééducation en face à face. L'IA peut proposer des exercices adaptatifs et aider au bilan, mais la rééducation nécessite une interaction humaine fine, une observation clinique et une adaptation constante au patient."
+  },
+  {
+    "slug": "comptables-auxiliaires-saisie",
+    "title": "Comptables auxiliaires et agents de saisie",
+    "exposure": 10,
+    "rationale": "La saisie comptable et le traitement de données sont des tâches routinières et entièrement numériques. L'IA et l'OCR automatisent déjà la majorité de ces tâches : reconnaissance de factures, rapprochements, classement. Ce métier est parmi les plus exposés à l'automatisation complète."
+  },
+  {
+    "slug": "ingenieurs-ia",
+    "title": "Ingénieurs en intelligence artificielle",
+    "exposure": 7,
+    "rationale": "Paradoxalement, les ingénieurs IA sont eux-mêmes exposés aux outils qu'ils créent. L'AutoML, les outils no-code/low-code et les assistants de programmation automatisent certaines tâches de développement de modèles. Cependant, la recherche fondamentale et l'architecture de systèmes IA complexes restent des compétences de pointe."
+  },
+  {
+    "slug": "ingenieurs-devops-cloud",
+    "title": "Ingénieurs DevOps et cloud",
+    "exposure": 7,
+    "rationale": "Le DevOps et le cloud sont des métiers entièrement numériques. L'IA automatise le provisionnement, le monitoring, la détection d'anomalies et la résolution d'incidents. Les architectures complexes et la stratégie cloud restent des compétences humaines, mais la productivité augmente considérablement."
+  },
+  {
+    "slug": "responsables-qualite",
+    "title": "Responsables qualité industrielle",
+    "exposure": 5,
+    "rationale": "La qualité industrielle combine audits terrain et analyse de données. L'IA améliore le contrôle qualité visuel (vision par ordinateur), l'analyse statistique et la traçabilité. Les audits, la gestion des non-conformités et les relations fournisseurs restent des activités humaines."
+  },
+  {
+    "slug": "dessinateurs-industriels",
+    "title": "Dessinateurs industriels et projeteurs",
+    "exposure": 8,
+    "rationale": "Le dessin industriel est entièrement numérique (CAO/DAO). L'IA de conception générative peut produire des plans et des modèles 3D à partir de spécifications, automatisant une grande partie du travail de mise en plan et de détail qui constituait le cœur du métier."
+  },
+  {
+    "slug": "techniciens-usinage",
+    "title": "Techniciens d'usinage",
+    "exposure": 5,
+    "rationale": "L'usinage est partiellement automatisé par les machines à commande numérique. L'IA optimise les paramètres de coupe et la programmation, mais le réglage des machines, le contrôle qualité et la maintenance restent des interventions manuelles nécessitant une expertise technique."
+  },
+  {
+    "slug": "caristes",
+    "title": "Caristes et conducteurs de chariots élévateurs",
+    "exposure": 6,
+    "rationale": "La manutention en entrepôt est un domaine où les AGV (véhicules à guidage automatique) et les robots autonomes progressent rapidement. L'IA optimise les trajectoires et le stockage. Cependant, les environnements complexes et les chargements non standards nécessitent encore une conduite humaine."
+  },
+  {
+    "slug": "chauffeurs-vtc-taxis",
+    "title": "Chauffeurs VTC et taxis",
+    "exposure": 6,
+    "rationale": "Le transport de personnes est un secteur clé pour la conduite autonome. Les avancées en véhicules autonomes menacent directement le métier à moyen terme. Cependant, la réglementation, les conditions urbaines complexes et le service client retardent le remplacement complet."
+  },
+  {
+    "slug": "agents-accueil",
+    "title": "Agents d'accueil et standardistes",
+    "exposure": 9,
+    "rationale": "L'accueil et le standard téléphonique sont des fonctions largement automatisables. Les chatbots, les systèmes de réponse vocale interactive et les assistants IA remplacent déjà la majorité des interactions de premier niveau. Seul l'accueil physique dans certains contextes conserve une dimension humaine."
+  },
+  {
+    "slug": "attaches-recherche-clinique",
+    "title": "Attachés de recherche clinique",
+    "exposure": 6,
+    "rationale": "La recherche clinique combine travail terrain (suivi des patients, inspections) et travail numérique (données, analyses, réglementation). L'IA accélère l'analyse des données d'essais, le monitoring et la pharmacovigilance, mais la gestion des sites et le suivi des patients restent humains."
+  },
+  {
+    "slug": "urbanistes-amenageurs",
+    "title": "Urbanistes et aménageurs",
+    "exposure": 6,
+    "rationale": "L'urbanisme combine analyses de données territoriales, conception de projets et concertation publique. L'IA améliore la modélisation urbaine, l'analyse de flux et la simulation de projets, mais la concertation citoyenne et le jugement politique restent des compétences humaines."
+  },
+  {
+    "slug": "artisans-art",
+    "title": "Artisans d'art (ébénistes, céramistes...)",
+    "exposure": 1,
+    "rationale": "L'artisanat d'art est un métier entièrement manuel fondé sur un savoir-faire ancestral et une créativité artistique unique. L'IA peut inspirer des designs, mais la réalisation physique des pièces — sculpture, tournage, marqueterie — est irremplaçable par la technologie."
+  },
+  {
+    "slug": "techniciens-audiovisuels",
+    "title": "Techniciens audiovisuels",
+    "exposure": 5,
+    "rationale": "Le métier combine manipulation d'équipements physiques (caméras, éclairage, son) et post-production numérique. L'IA transforme le montage, l'étalonnage et les effets spéciaux, mais la captation en direct et la gestion technique sur le terrain restent des activités manuelles."
+  },
+  {
+    "slug": "comediens-artistes",
+    "title": "Comédiens et artistes du spectacle",
+    "exposure": 6,
+    "rationale": "Le spectacle vivant reste profondément humain, mais les doublures numériques, la synthèse vocale et les deepfakes menacent le travail dans les médias numériques. La performance scénique en direct conserve sa valeur, mais le doublage et les rôles secondaires sont vulnérables."
+  },
+  {
+    "slug": "musiciens-compositeurs",
+    "title": "Musiciens et compositeurs",
+    "exposure": 6,
+    "rationale": "La composition musicale est de plus en plus assistée par l'IA (génération de mélodies, arrangements automatiques). L'interprétation live et la performance scénique restent humaines, mais la musique de fond, les jingles et la production d'ambiance sont directement menacés."
+  },
+  {
+    "slug": "responsables-supply-chain",
+    "title": "Responsables de la chaîne d'approvisionnement",
+    "exposure": 7,
+    "rationale": "La supply chain est un domaine très piloté par les données et les algorithmes. L'IA optimise les prévisions de demande, les stocks, les tournées et la gestion des risques fournisseurs. La stratégie et la gestion de crise restent humaines, mais le métier est fortement transformé."
+  },
+  {
+    "slug": "directeurs-financiers",
+    "title": "Directeurs financiers",
+    "exposure": 7,
+    "rationale": "La direction financière est un métier numérique d'analyse et de pilotage. L'IA automatise le reporting, la trésorerie et l'analyse de risques. Le leadership, les relations avec les investisseurs et la stratégie financière restent des compétences humaines essentielles."
+  },
+  {
+    "slug": "charges-recrutement",
+    "title": "Chargés de recrutement",
+    "exposure": 8,
+    "rationale": "Le recrutement est fortement impacté par l'IA : sourcing automatisé, tri de CV, pré-qualification par chatbot, analyse prédictive de la performance. Les entretiens et l'évaluation des soft skills restent humains, mais la majorité des tâches amont sont automatisables."
+  },
+  {
+    "slug": "agents-voyages",
+    "title": "Agents de voyages",
+    "exposure": 9,
+    "rationale": "L'agence de voyages traditionnelle est l'un des métiers les plus impactés par la digitalisation. Les plateformes de réservation en ligne, les comparateurs et les assistants IA de planification de voyage remplacent la quasi-totalité des services d'intermédiation."
+  },
+  {
+    "slug": "techniciens-telecoms",
+    "title": "Techniciens en télécommunications",
+    "exposure": 3,
+    "rationale": "L'installation et la maintenance des réseaux télécoms sont des interventions physiques sur des infrastructures (fibre, antennes, câblage). L'IA aide au diagnostic à distance et à l'optimisation réseau, mais le déploiement et la maintenance sur le terrain restent manuels."
+  },
+  {
+    "slug": "techniciens-electronique",
+    "title": "Techniciens en électronique",
+    "exposure": 4,
+    "rationale": "L'électronique combine conception numérique et fabrication/réparation physique. L'IA améliore la conception de circuits et le test automatisé, mais le dépannage, le prototypage et la maintenance d'équipements restent des activités manuelles spécialisées."
+  },
+  {
+    "slug": "ouvriers-viticoles",
+    "title": "Ouvriers viticoles",
+    "exposure": 1,
+    "rationale": "Le travail viticole est essentiellement physique et saisonnier : taille, vendanges, entretien des vignes. L'agriculture de précision et les drones apportent des données, mais les gestes viticoles restent manuels et dépendent fortement du terroir et des conditions naturelles."
+  },
+  {
+    "slug": "marins-pecheurs",
+    "title": "Marins-pêcheurs",
+    "exposure": 2,
+    "rationale": "La pêche maritime est un métier physique exercé en mer dans des conditions difficiles. L'IA peut aider à la localisation des bancs de poissons et à la navigation, mais la capture, le tri et la gestion du navire restent des activités humaines exigeantes."
+  },
+  {
+    "slug": "ux-ui-designers",
+    "title": "UX/UI Designers",
+    "exposure": 8,
+    "rationale": "Le design d'interfaces est entièrement numérique. L'IA générative produit des maquettes, des wireframes et des prototypes d'interfaces. La recherche utilisateur et la stratégie d'expérience restent humaines, mais la production de livrables visuels est fortement automatisable."
+  },
+  {
+    "slug": "chefs-cuisine",
+    "title": "Chefs de cuisine et chefs de partie",
+    "exposure": 2,
+    "rationale": "La cuisine professionnelle est un métier physique de création culinaire, de gestion d'équipe et de service. L'IA peut optimiser les menus et les approvisionnements, mais la création de recettes, le dressage et la gestion du rush en cuisine restent des compétences humaines."
+  },
+  {
+    "slug": "directeurs-hotel",
+    "title": "Directeurs d'hôtel",
+    "exposure": 5,
+    "rationale": "La direction hôtelière combine management opérationnel sur site et gestion numérique (revenue management, CRM). L'IA optimise la tarification dynamique et l'expérience client, mais le management d'équipe, l'accueil VIP et la gestion quotidienne restent des fonctions humaines."
+  },
+  {
+    "slug": "juristes-entreprise",
+    "title": "Juristes d'entreprise",
+    "exposure": 7,
+    "rationale": "Le droit des affaires est un travail largement numérique : rédaction de contrats, analyse réglementaire, veille juridique. L'IA accélère la recherche juridique, l'analyse de clauses et la compliance. Le conseil stratégique et la négociation restent des compétences humaines."
+  },
+  {
+    "slug": "gestionnaires-paie",
+    "title": "Gestionnaires de paie",
+    "exposure": 9,
+    "rationale": "La gestion de paie est un métier routinier et entièrement numérique. L'automatisation des logiciels de paie, couplée à l'IA pour la veille sociale et le traitement des cas complexes, réduit drastiquement les besoins en effectifs. Les cas spéciaux et le conseil social restent humains."
+  },
+  {
+    "slug": "ingenieurs-genie-civil",
+    "title": "Ingénieurs en génie civil",
+    "exposure": 6,
+    "rationale": "Le génie civil combine conception numérique (BIM, calculs de structures) et supervision de chantier. L'IA améliore la simulation, l'optimisation des matériaux et la planification, mais la supervision terrain et la coordination de projets complexes restent des compétences humaines."
+  },
+  {
+    "slug": "manipulateurs-radiologie",
+    "title": "Manipulateurs en électroradiologie",
+    "exposure": 5,
+    "rationale": "Le manipulateur en radiologie combine positionnement du patient (physique) et acquisition d'images médicales. L'IA transforme l'interprétation des images (aide au diagnostic radiologique), mais la réalisation de l'examen et le contact patient restent des activités humaines."
+  },
+  {
+    "slug": "dieteticiens-nutritionnistes",
+    "title": "Diététiciens et nutritionnistes",
+    "exposure": 5,
+    "rationale": "La nutrition combine évaluation clinique et travail de conseil personnalisé. L'IA peut générer des plans alimentaires et analyser les habitudes nutritionnelles, mais l'accompagnement motivationnel, l'adaptation aux pathologies et la relation thérapeutique restent humains."
+  },
+  {
+    "slug": "conducteurs-trains",
+    "title": "Conducteurs de trains",
+    "exposure": 6,
+    "rationale": "La conduite de trains est un domaine où l'automatisation est déjà avancée (lignes de métro automatiques). L'extension aux trains grandes lignes progresse, mais les contraintes de sécurité, la gestion d'urgence et la diversité des lignes freinent le remplacement complet des conducteurs."
+  },
+  {
+    "slug": "controleurs-aeriens",
+    "title": "Contrôleurs aériens",
+    "exposure": 5,
+    "rationale": "Le contrôle aérien est un métier numérique de haute responsabilité. L'IA peut aider à l'optimisation des trajectoires et à la détection de conflits, mais les décisions critiques en temps réel et la gestion de situations d'urgence nécessitent un jugement humain aiguisé."
+  },
+  {
+    "slug": "pilotes-ligne",
+    "title": "Pilotes de ligne",
+    "exposure": 4,
+    "rationale": "Le pilotage de ligne est déjà fortement assisté par l'automatisation (pilote automatique). L'IA pourrait à terme permettre le vol autonome, mais les contraintes réglementaires, la gestion d'urgence et la confiance du public maintiennent le besoin de pilotes humains."
+  },
+  {
+    "slug": "livreurs-coursiers",
+    "title": "Livreurs et coursiers",
+    "exposure": 4,
+    "rationale": "La livraison du dernier kilomètre est un travail physique dans des environnements urbains complexes. Les drones et robots de livraison progressent, mais les contraintes logistiques, les immeubles et les interactions humaines maintiennent le besoin de livreurs pour la majorité des situations."
+  },
+  {
+    "slug": "responsables-hse",
+    "title": "Responsables HSE (hygiène sécurité environnement)",
+    "exposure": 5,
+    "rationale": "La gestion HSE combine audits terrain et travail réglementaire numérique. L'IA améliore l'analyse des risques, la surveillance environnementale et le reporting réglementaire, mais les inspections, les formations et la gestion de crise restent des activités humaines."
+  },
+  {
+    "slug": "techniciens-nucleaire",
+    "title": "Techniciens de l'énergie nucléaire",
+    "exposure": 3,
+    "rationale": "Le nucléaire est un secteur hautement réglementé nécessitant des interventions physiques en environnement contrôlé. L'IA aide à la maintenance prédictive et au monitoring, mais les opérations de maintenance, les contrôles et les procédures de sûreté restent des activités humaines strictement encadrées."
+  },
+  {
+    "slug": "chefs-produit-marketing",
+    "title": "Chefs de produit marketing",
+    "exposure": 7,
+    "rationale": "Le chef de produit travaille principalement sur ordinateur : études de marché, analyses concurrentielles, plans de lancement. L'IA générative et l'analyse prédictive automatisent une grande partie de ces tâches. La vision produit et la coordination restent humaines."
+  },
+  {
+    "slug": "acheteurs-approvisionneurs",
+    "title": "Acheteurs et approvisionneurs",
+    "exposure": 6,
+    "rationale": "Les achats combinent analyse de marché numérique et négociation humaine. L'IA optimise le sourcing, la comparaison des offres et la gestion des contrats, mais la négociation, la relation fournisseur et la gestion des risques d'approvisionnement restent des compétences interpersonnelles."
+  },
+  {
+    "slug": "bibliothecaires-documentalistes",
+    "title": "Bibliothécaires et documentalistes",
+    "exposure": 7,
+    "rationale": "La documentation et la gestion de l'information sont des métiers numériques par essence. L'IA peut indexer, rechercher et résumer des documents plus efficacement qu'un humain. La médiation culturelle et l'accueil du public en bibliothèque restent des activités humaines."
+  },
+  {
+    "slug": "moniteurs-auto-ecole",
+    "title": "Moniteurs d'auto-école",
+    "exposure": 4,
+    "rationale": "L'enseignement de la conduite combine instruction théorique (de plus en plus en ligne) et formation pratique en voiture. Les simulateurs et l'e-learning réduisent le besoin de cours théoriques, mais la formation pratique en conditions réelles reste une activité humaine de supervision."
+  },
+  {
+    "slug": "educateurs-jeunes-enfants",
+    "title": "Éducateurs de jeunes enfants",
+    "exposure": 1,
+    "rationale": "L'éducation des jeunes enfants est un métier de soin et d'éveil nécessitant une présence physique constante et des compétences relationnelles fines. L'IA n'a pratiquement aucune capacité à remplacer l'interaction humaine bienveillante auprès des tout-petits."
+  },
+  {
+    "slug": "rssi",
+    "title": "Responsables de la sécurité informatique (RSSI)",
+    "exposure": 6,
+    "rationale": "La sécurité informatique est un domaine numérique en tension. L'IA automatise la détection de menaces et la réponse aux incidents, mais les cyberattaques sophistiquées créent une demande croissante pour l'expertise humaine en gouvernance de la sécurité et en réponse stratégique."
+  },
+  {
+    "slug": "technico-commerciaux",
+    "title": "Technico-commerciaux",
+    "exposure": 5,
+    "rationale": "Le technico-commercial combine expertise technique et démarche commerciale de terrain. L'IA améliore la prospection, le CRM et la personnalisation des offres, mais la visite client, la démonstration technique et la négociation restent des activités relationnelles."
+  },
+  {
+    "slug": "fleuristes",
+    "title": "Fleuristes",
+    "exposure": 2,
+    "rationale": "Le métier de fleuriste est artisanal et créatif : composition de bouquets, entretien des fleurs, conseil client. Le e-commerce de fleurs progresse, mais la composition florale et le contact client en boutique restent des activités manuelles et sensorielles."
+  }
+]
