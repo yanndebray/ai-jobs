@@ -1,0 +1,1042 @@
+[
+  {
+    "title": "Comptables et auditeurs",
+    "rome_code": "M1203",
+    "rncp": "RNCP35526",
+    "category": "support-entreprise",
+    "slug": "comptables-auditeurs",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1203"
+  },
+  {
+    "title": "Développeurs informatiques",
+    "rome_code": "M1805",
+    "rncp": "RNCP36137",
+    "category": "informatique-telecoms",
+    "slug": "developpeurs-informatiques",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1805"
+  },
+  {
+    "title": "Infirmiers en soins généraux",
+    "rome_code": "J1506",
+    "rncp": "RNCP8940",
+    "category": "sante",
+    "slug": "infirmiers-soins-generaux",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/J1506"
+  },
+  {
+    "title": "Enseignants du secondaire",
+    "rome_code": "K2107",
+    "rncp": "RNCP24426",
+    "category": "services-collectivite",
+    "slug": "enseignants-secondaire",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K2107"
+  },
+  {
+    "title": "Médecins généralistes",
+    "rome_code": "J1102",
+    "rncp": "RNCP34848",
+    "category": "sante",
+    "slug": "medecins-generalistes",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/J1102"
+  },
+  {
+    "title": "Avocats",
+    "rome_code": "K1903",
+    "rncp": "RNCP24425",
+    "category": "services-collectivite",
+    "slug": "avocats",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K1903"
+  },
+  {
+    "title": "Agents immobiliers",
+    "rome_code": "C1504",
+    "rncp": "RNCP34173",
+    "category": "banque-assurance-immobilier",
+    "slug": "agents-immobiliers",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/C1504"
+  },
+  {
+    "title": "Électriciens du bâtiment",
+    "rome_code": "F1602",
+    "rncp": "RNCP35333",
+    "category": "construction-batiment",
+    "slug": "electriciens-batiment",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/F1602"
+  },
+  {
+    "title": "Plombiers et chauffagistes",
+    "rome_code": "F1603",
+    "rncp": "RNCP35191",
+    "category": "construction-batiment",
+    "slug": "plombiers-chauffagistes",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/F1603"
+  },
+  {
+    "title": "Cuisiniers",
+    "rome_code": "G1602",
+    "rncp": "RNCP18150",
+    "category": "hotellerie-restauration",
+    "slug": "cuisiniers",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/G1602"
+  },
+  {
+    "title": "Serveurs en restauration",
+    "rome_code": "G1803",
+    "rncp": "RNCP34422",
+    "category": "hotellerie-restauration",
+    "slug": "serveurs-restauration",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/G1803"
+  },
+  {
+    "title": "Aides-soignants",
+    "rome_code": "J1501",
+    "rncp": "RNCP35830",
+    "category": "sante",
+    "slug": "aides-soignants",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/J1501"
+  },
+  {
+    "title": "Pharmaciens",
+    "rome_code": "J1202",
+    "rncp": "RNCP34319",
+    "category": "sante",
+    "slug": "pharmaciens",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/J1202"
+  },
+  {
+    "title": "Conducteurs de travaux",
+    "rome_code": "F1201",
+    "rncp": "RNCP35898",
+    "category": "construction-batiment",
+    "slug": "conducteurs-travaux",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/F1201"
+  },
+  {
+    "title": "Maçons",
+    "rome_code": "F1703",
+    "rncp": "RNCP35310",
+    "category": "construction-batiment",
+    "slug": "macons",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/F1703"
+  },
+  {
+    "title": "Administrateurs de systèmes informatiques",
+    "rome_code": "M1801",
+    "rncp": "RNCP31678",
+    "category": "informatique-telecoms",
+    "slug": "administrateurs-systemes",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1801"
+  },
+  {
+    "title": "Analystes de données",
+    "rome_code": "M1403",
+    "rncp": "RNCP34964",
+    "category": "informatique-telecoms",
+    "slug": "analystes-donnees",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1403"
+  },
+  {
+    "title": "Graphistes et designers visuels",
+    "rome_code": "E1205",
+    "rncp": "RNCP35634",
+    "category": "communication-media",
+    "slug": "graphistes-designers",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/E1205"
+  },
+  {
+    "title": "Journalistes",
+    "rome_code": "E1106",
+    "rncp": "RNCP34726",
+    "category": "communication-media",
+    "slug": "journalistes",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/E1106"
+  },
+  {
+    "title": "Traducteurs et interprètes",
+    "rome_code": "E1108",
+    "rncp": "RNCP34167",
+    "category": "communication-media",
+    "slug": "traducteurs-interpretes",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/E1108"
+  },
+  {
+    "title": "Agents d'entretien de locaux",
+    "rome_code": "K2204",
+    "rncp": "RNCP34684",
+    "category": "services-collectivite",
+    "slug": "agents-entretien-locaux",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K2204"
+  },
+  {
+    "title": "Responsables des ressources humaines",
+    "rome_code": "M1503",
+    "rncp": "RNCP36411",
+    "category": "support-entreprise",
+    "slug": "responsables-rh",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1503"
+  },
+  {
+    "title": "Secrétaires et assistants administratifs",
+    "rome_code": "M1607",
+    "rncp": "RNCP36804",
+    "category": "support-entreprise",
+    "slug": "secretaires-assistants-admin",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1607"
+  },
+  {
+    "title": "Vendeurs en magasin",
+    "rome_code": "D1214",
+    "rncp": "RNCP13620",
+    "category": "commerce-vente",
+    "slug": "vendeurs-magasin",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/D1214"
+  },
+  {
+    "title": "Responsables commerciaux",
+    "rome_code": "D1406",
+    "rncp": "RNCP36534",
+    "category": "commerce-vente",
+    "slug": "responsables-commerciaux",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/D1406"
+  },
+  {
+    "title": "Techniciens de maintenance industrielle",
+    "rome_code": "I1304",
+    "rncp": "RNCP35191",
+    "category": "installation-maintenance",
+    "slug": "techniciens-maintenance-industrielle",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/I1304"
+  },
+  {
+    "title": "Conducteurs routiers de marchandises",
+    "rome_code": "N4101",
+    "rncp": "RNCP1883",
+    "category": "transport-logistique",
+    "slug": "conducteurs-routiers",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/N4101"
+  },
+  {
+    "title": "Magasiniers et préparateurs de commandes",
+    "rome_code": "N1103",
+    "rncp": "RNCP34860",
+    "category": "transport-logistique",
+    "slug": "magasiniers-preparateurs",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/N1103"
+  },
+  {
+    "title": "Agriculteurs et éleveurs",
+    "rome_code": "A1416",
+    "rncp": "RNCP29257",
+    "category": "agriculture-peche",
+    "slug": "agriculteurs-eleveurs",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/A1416"
+  },
+  {
+    "title": "Architectes",
+    "rome_code": "F1101",
+    "rncp": "RNCP24932",
+    "category": "construction-batiment",
+    "slug": "architectes",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/F1101"
+  },
+  {
+    "title": "Ingénieurs en mécanique",
+    "rome_code": "H1206",
+    "rncp": "RNCP37370",
+    "category": "industrie",
+    "slug": "ingenieurs-mecanique",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/H1206"
+  },
+  {
+    "title": "Techniciens de laboratoire",
+    "rome_code": "J1302",
+    "rncp": "RNCP6519",
+    "category": "sante",
+    "slug": "techniciens-laboratoire",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/J1302"
+  },
+  {
+    "title": "Kinésithérapeutes",
+    "rome_code": "J1404",
+    "rncp": "RNCP28353",
+    "category": "sante",
+    "slug": "kinesitherapeutes",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/J1404"
+  },
+  {
+    "title": "Pompiers",
+    "rome_code": "K1705",
+    "rncp": "RNCP2523",
+    "category": "services-collectivite",
+    "slug": "pompiers",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K1705"
+  },
+  {
+    "title": "Policiers",
+    "rome_code": "K1706",
+    "rncp": "RNCP2580",
+    "category": "services-collectivite",
+    "slug": "policiers",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K1706"
+  },
+  {
+    "title": "Éducateurs spécialisés",
+    "rome_code": "K1207",
+    "rncp": "RNCP37676",
+    "category": "services-collectivite",
+    "slug": "educateurs-specialises",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K1207"
+  },
+  {
+    "title": "Travailleurs sociaux",
+    "rome_code": "K1201",
+    "rncp": "RNCP37675",
+    "category": "services-collectivite",
+    "slug": "travailleurs-sociaux",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K1201"
+  },
+  {
+    "title": "Directeurs d'établissement",
+    "rome_code": "M1301",
+    "rncp": "RNCP35280",
+    "category": "support-entreprise",
+    "slug": "directeurs-etablissement",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1301"
+  },
+  {
+    "title": "Responsables logistique",
+    "rome_code": "N1301",
+    "rncp": "RNCP34198",
+    "category": "transport-logistique",
+    "slug": "responsables-logistique",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/N1301"
+  },
+  {
+    "title": "Chefs de projet informatique",
+    "rome_code": "M1803",
+    "rncp": "RNCP35475",
+    "category": "informatique-telecoms",
+    "slug": "chefs-projet-informatique",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1803"
+  },
+  {
+    "title": "Conseillers bancaires",
+    "rome_code": "C1206",
+    "rncp": "RNCP34446",
+    "category": "banque-assurance-immobilier",
+    "slug": "conseillers-bancaires",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/C1206"
+  },
+  {
+    "title": "Agents d'assurance",
+    "rome_code": "C1102",
+    "rncp": "RNCP36130",
+    "category": "banque-assurance-immobilier",
+    "slug": "agents-assurance",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/C1102"
+  },
+  {
+    "title": "Boulangers et pâtissiers",
+    "rome_code": "D1102",
+    "rncp": "RNCP592",
+    "category": "commerce-vente",
+    "slug": "boulangers-patissiers",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/D1102"
+  },
+  {
+    "title": "Bouchers et charcutiers",
+    "rome_code": "D1101",
+    "rncp": "RNCP585",
+    "category": "commerce-vente",
+    "slug": "bouchers-charcutiers",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/D1101"
+  },
+  {
+    "title": "Caissiers et employés de libre-service",
+    "rome_code": "D1505",
+    "rncp": "RNCP34947",
+    "category": "commerce-vente",
+    "slug": "caissiers-libre-service",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/D1505"
+  },
+  {
+    "title": "Opérateurs de production industrielle",
+    "rome_code": "H3302",
+    "rncp": "RNCP35512",
+    "category": "industrie",
+    "slug": "operateurs-production",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/H3302"
+  },
+  {
+    "title": "Soudeurs",
+    "rome_code": "H2913",
+    "rncp": "RNCP35696",
+    "category": "industrie",
+    "slug": "soudeurs",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/H2913"
+  },
+  {
+    "title": "Mécaniciens automobiles",
+    "rome_code": "I1604",
+    "rncp": "RNCP37011",
+    "category": "installation-maintenance",
+    "slug": "mecaniciens-automobiles",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/I1604"
+  },
+  {
+    "title": "Coiffeurs",
+    "rome_code": "D1202",
+    "rncp": "RNCP34670",
+    "category": "commerce-vente",
+    "slug": "coiffeurs",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/D1202"
+  },
+  {
+    "title": "Esthéticiens",
+    "rome_code": "D1208",
+    "rncp": "RNCP31041",
+    "category": "commerce-vente",
+    "slug": "estheticiens",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/D1208"
+  },
+  {
+    "title": "Experts-comptables",
+    "rome_code": "M1202",
+    "rncp": "RNCP35044",
+    "category": "support-entreprise",
+    "slug": "experts-comptables",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1202"
+  },
+  {
+    "title": "Contrôleurs de gestion",
+    "rome_code": "M1204",
+    "rncp": "RNCP35009",
+    "category": "support-entreprise",
+    "slug": "controleurs-gestion",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1204"
+  },
+  {
+    "title": "Chargés de communication",
+    "rome_code": "E1103",
+    "rncp": "RNCP36767",
+    "category": "communication-media",
+    "slug": "charges-communication",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/E1103"
+  },
+  {
+    "title": "Webmasters et community managers",
+    "rome_code": "E1101",
+    "rncp": "RNCP31113",
+    "category": "communication-media",
+    "slug": "webmasters-community-managers",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/E1101"
+  },
+  {
+    "title": "Chirurgiens-dentistes",
+    "rome_code": "J1103",
+    "rncp": "RNCP34849",
+    "category": "sante",
+    "slug": "chirurgiens-dentistes",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/J1103"
+  },
+  {
+    "title": "Sages-femmes",
+    "rome_code": "J1104",
+    "rncp": "RNCP8857",
+    "category": "sante",
+    "slug": "sages-femmes",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/J1104"
+  },
+  {
+    "title": "Vétérinaires",
+    "rome_code": "A1504",
+    "rncp": "RNCP34676",
+    "category": "agriculture-peche",
+    "slug": "veterinaires",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/A1504"
+  },
+  {
+    "title": "Paysagistes et jardiniers",
+    "rome_code": "A1203",
+    "rncp": "RNCP31691",
+    "category": "agriculture-peche",
+    "slug": "paysagistes-jardiniers",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/A1203"
+  },
+  {
+    "title": "Agents de sécurité",
+    "rome_code": "K2503",
+    "rncp": "RNCP34054",
+    "category": "services-collectivite",
+    "slug": "agents-securite",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K2503"
+  },
+  {
+    "title": "Conducteurs de bus et tramway",
+    "rome_code": "N4103",
+    "rncp": "RNCP31087",
+    "category": "transport-logistique",
+    "slug": "conducteurs-bus-tramway",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/N4103"
+  },
+  {
+    "title": "Techniciens en informatique",
+    "rome_code": "I1401",
+    "rncp": "RNCP37682",
+    "category": "informatique-telecoms",
+    "slug": "techniciens-informatique",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/I1401"
+  },
+  {
+    "title": "Data scientists",
+    "rome_code": "M1805",
+    "rncp": "RNCP35288",
+    "category": "informatique-telecoms",
+    "slug": "data-scientists",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1805"
+  },
+  {
+    "title": "Ingénieurs en cybersécurité",
+    "rome_code": "M1802",
+    "rncp": "RNCP36399",
+    "category": "informatique-telecoms",
+    "slug": "ingenieurs-cybersecurite",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1802"
+  },
+  {
+    "title": "Enseignants du primaire (professeurs des écoles)",
+    "rome_code": "K2106",
+    "rncp": "RNCP24427",
+    "category": "services-collectivite",
+    "slug": "enseignants-primaire",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K2106"
+  },
+  {
+    "title": "Professeurs d'université et chercheurs",
+    "rome_code": "K2108",
+    "rncp": "RNCP37204",
+    "category": "services-collectivite",
+    "slug": "professeurs-universite",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K2108"
+  },
+  {
+    "title": "Formateurs professionnels",
+    "rome_code": "K2111",
+    "rncp": "RNCP37275",
+    "category": "services-collectivite",
+    "slug": "formateurs-professionnels",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K2111"
+  },
+  {
+    "title": "Assistants maternels et auxiliaires de puériculture",
+    "rome_code": "K1303",
+    "rncp": "RNCP4496",
+    "category": "services-collectivite",
+    "slug": "assistants-maternels",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K1303"
+  },
+  {
+    "title": "Aides à domicile",
+    "rome_code": "K1302",
+    "rncp": "RNCP4496",
+    "category": "services-collectivite",
+    "slug": "aides-domicile",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K1302"
+  },
+  {
+    "title": "Directeurs marketing",
+    "rome_code": "M1705",
+    "rncp": "RNCP35206",
+    "category": "support-entreprise",
+    "slug": "directeurs-marketing",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1705"
+  },
+  {
+    "title": "Rédacteurs web et copywriters",
+    "rome_code": "E1104",
+    "rncp": "RNCP34726",
+    "category": "communication-media",
+    "slug": "redacteurs-web",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/E1104"
+  },
+  {
+    "title": "Actuaires",
+    "rome_code": "C1104",
+    "rncp": "RNCP31485",
+    "category": "banque-assurance-immobilier",
+    "slug": "actuaires",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/C1104"
+  },
+  {
+    "title": "Notaires",
+    "rome_code": "K1901",
+    "rncp": "RNCP24420",
+    "category": "services-collectivite",
+    "slug": "notaires",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K1901"
+  },
+  {
+    "title": "Huissiers de justice (commissaires de justice)",
+    "rome_code": "K1902",
+    "rncp": "RNCP37281",
+    "category": "services-collectivite",
+    "slug": "commissaires-justice",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K1902"
+  },
+  {
+    "title": "Conducteurs d'engins de chantier",
+    "rome_code": "F1302",
+    "rncp": "RNCP31717",
+    "category": "construction-batiment",
+    "slug": "conducteurs-engins-chantier",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/F1302"
+  },
+  {
+    "title": "Peintres en bâtiment",
+    "rome_code": "F1606",
+    "rncp": "RNCP1085",
+    "category": "construction-batiment",
+    "slug": "peintres-batiment",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/F1606"
+  },
+  {
+    "title": "Couvreurs et charpentiers",
+    "rome_code": "F1610",
+    "rncp": "RNCP1082",
+    "category": "construction-batiment",
+    "slug": "couvreurs-charpentiers",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/F1610"
+  },
+  {
+    "title": "Réceptionnistes hôteliers",
+    "rome_code": "G1703",
+    "rncp": "RNCP34421",
+    "category": "hotellerie-restauration",
+    "slug": "receptionnistes-hoteliers",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/G1703"
+  },
+  {
+    "title": "Guides touristiques et animateurs",
+    "rome_code": "G1201",
+    "rncp": "RNCP34169",
+    "category": "hotellerie-restauration",
+    "slug": "guides-touristiques",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/G1201"
+  },
+  {
+    "title": "Techniciens de l'environnement",
+    "rome_code": "A1303",
+    "rncp": "RNCP35520",
+    "category": "agriculture-peche",
+    "slug": "techniciens-environnement",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/A1303"
+  },
+  {
+    "title": "Ingénieurs en énergie",
+    "rome_code": "H1206",
+    "rncp": "RNCP37370",
+    "category": "industrie",
+    "slug": "ingenieurs-energie",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/H1206"
+  },
+  {
+    "title": "Techniciens de maintenance en chauffage et climatisation",
+    "rome_code": "I1308",
+    "rncp": "RNCP34113",
+    "category": "installation-maintenance",
+    "slug": "techniciens-chauffage-clim",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/I1308"
+  },
+  {
+    "title": "Opticiens-lunetiers",
+    "rome_code": "J1405",
+    "rncp": "RNCP34275",
+    "category": "sante",
+    "slug": "opticiens-lunetiers",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/J1405"
+  },
+  {
+    "title": "Psychologues",
+    "rome_code": "J1104",
+    "rncp": "RNCP34234",
+    "category": "sante",
+    "slug": "psychologues",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/J1104"
+  },
+  {
+    "title": "Ergothérapeutes",
+    "rome_code": "J1403",
+    "rncp": "RNCP18364",
+    "category": "sante",
+    "slug": "ergotherapeutes",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/J1403"
+  },
+  {
+    "title": "Orthophonistes",
+    "rome_code": "J1406",
+    "rncp": "RNCP7243",
+    "category": "sante",
+    "slug": "orthophonistes",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/J1406"
+  },
+  {
+    "title": "Comptables auxiliaires et agents de saisie",
+    "rome_code": "M1203",
+    "rncp": "RNCP5881",
+    "category": "support-entreprise",
+    "slug": "comptables-auxiliaires-saisie",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1203"
+  },
+  {
+    "title": "Ingénieurs en intelligence artificielle",
+    "rome_code": "M1805",
+    "rncp": "RNCP36137",
+    "category": "informatique-telecoms",
+    "slug": "ingenieurs-ia",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1805"
+  },
+  {
+    "title": "Ingénieurs DevOps et cloud",
+    "rome_code": "M1801",
+    "rncp": "RNCP36286",
+    "category": "informatique-telecoms",
+    "slug": "ingenieurs-devops-cloud",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1801"
+  },
+  {
+    "title": "Responsables qualité industrielle",
+    "rome_code": "H1502",
+    "rncp": "RNCP36389",
+    "category": "industrie",
+    "slug": "responsables-qualite",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/H1502"
+  },
+  {
+    "title": "Dessinateurs industriels et projeteurs",
+    "rome_code": "H1203",
+    "rncp": "RNCP34660",
+    "category": "industrie",
+    "slug": "dessinateurs-industriels",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/H1203"
+  },
+  {
+    "title": "Techniciens d'usinage",
+    "rome_code": "H2903",
+    "rncp": "RNCP35700",
+    "category": "industrie",
+    "slug": "techniciens-usinage",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/H2903"
+  },
+  {
+    "title": "Caristes et conducteurs de chariots élévateurs",
+    "rome_code": "N1101",
+    "rncp": "RNCP239",
+    "category": "transport-logistique",
+    "slug": "caristes",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/N1101"
+  },
+  {
+    "title": "Chauffeurs VTC et taxis",
+    "rome_code": "N4102",
+    "rncp": "RNCP37186",
+    "category": "transport-logistique",
+    "slug": "chauffeurs-vtc-taxis",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/N4102"
+  },
+  {
+    "title": "Agents d'accueil et standardistes",
+    "rome_code": "M1601",
+    "rncp": "RNCP17791",
+    "category": "support-entreprise",
+    "slug": "agents-accueil",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1601"
+  },
+  {
+    "title": "Attachés de recherche clinique",
+    "rome_code": "K2402",
+    "rncp": "RNCP34852",
+    "category": "services-collectivite",
+    "slug": "attaches-recherche-clinique",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K2402"
+  },
+  {
+    "title": "Urbanistes et aménageurs",
+    "rome_code": "K1802",
+    "rncp": "RNCP34832",
+    "category": "services-collectivite",
+    "slug": "urbanistes-amenageurs",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K1802"
+  },
+  {
+    "title": "Artisans d'art (ébénistes, céramistes...)",
+    "rome_code": "B1101",
+    "rncp": "RNCP37307",
+    "category": "arts-artisanat",
+    "slug": "artisans-art",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/B1101"
+  },
+  {
+    "title": "Techniciens audiovisuels",
+    "rome_code": "L1505",
+    "rncp": "RNCP35758",
+    "category": "spectacle",
+    "slug": "techniciens-audiovisuels",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/L1505"
+  },
+  {
+    "title": "Comédiens et artistes du spectacle",
+    "rome_code": "L1203",
+    "rncp": "RNCP34894",
+    "category": "spectacle",
+    "slug": "comediens-artistes",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/L1203"
+  },
+  {
+    "title": "Musiciens et compositeurs",
+    "rome_code": "L1202",
+    "rncp": "RNCP34896",
+    "category": "spectacle",
+    "slug": "musiciens-compositeurs",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/L1202"
+  },
+  {
+    "title": "Responsables de la chaîne d'approvisionnement",
+    "rome_code": "N1301",
+    "rncp": "RNCP34198",
+    "category": "transport-logistique",
+    "slug": "responsables-supply-chain",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/N1301"
+  },
+  {
+    "title": "Directeurs financiers",
+    "rome_code": "M1201",
+    "rncp": "RNCP35916",
+    "category": "support-entreprise",
+    "slug": "directeurs-financiers",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1201"
+  },
+  {
+    "title": "Chargés de recrutement",
+    "rome_code": "M1502",
+    "rncp": "RNCP36411",
+    "category": "support-entreprise",
+    "slug": "charges-recrutement",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1502"
+  },
+  {
+    "title": "Agents de voyages",
+    "rome_code": "G1303",
+    "rncp": "RNCP34592",
+    "category": "hotellerie-restauration",
+    "slug": "agents-voyages",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/G1303"
+  },
+  {
+    "title": "Techniciens en télécommunications",
+    "rome_code": "I1307",
+    "rncp": "RNCP35585",
+    "category": "installation-maintenance",
+    "slug": "techniciens-telecoms",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/I1307"
+  },
+  {
+    "title": "Techniciens en électronique",
+    "rome_code": "I1305",
+    "rncp": "RNCP35585",
+    "category": "installation-maintenance",
+    "slug": "techniciens-electronique",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/I1305"
+  },
+  {
+    "title": "Ouvriers viticoles",
+    "rome_code": "A1405",
+    "rncp": "RNCP24928",
+    "category": "agriculture-peche",
+    "slug": "ouvriers-viticoles",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/A1405"
+  },
+  {
+    "title": "Marins-pêcheurs",
+    "rome_code": "A1407",
+    "rncp": "RNCP13924",
+    "category": "agriculture-peche",
+    "slug": "marins-pecheurs",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/A1407"
+  },
+  {
+    "title": "UX/UI Designers",
+    "rome_code": "E1205",
+    "rncp": "RNCP35634",
+    "category": "communication-media",
+    "slug": "ux-ui-designers",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/E1205"
+  },
+  {
+    "title": "Chefs de cuisine et chefs de partie",
+    "rome_code": "G1601",
+    "rncp": "RNCP34317",
+    "category": "hotellerie-restauration",
+    "slug": "chefs-cuisine",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/G1601"
+  },
+  {
+    "title": "Directeurs d'hôtel",
+    "rome_code": "G1402",
+    "rncp": "RNCP34427",
+    "category": "hotellerie-restauration",
+    "slug": "directeurs-hotel",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/G1402"
+  },
+  {
+    "title": "Juristes d'entreprise",
+    "rome_code": "K1903",
+    "rncp": "RNCP35924",
+    "category": "services-collectivite",
+    "slug": "juristes-entreprise",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K1903"
+  },
+  {
+    "title": "Gestionnaires de paie",
+    "rome_code": "M1501",
+    "rncp": "RNCP35633",
+    "category": "support-entreprise",
+    "slug": "gestionnaires-paie",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1501"
+  },
+  {
+    "title": "Ingénieurs en génie civil",
+    "rome_code": "F1106",
+    "rncp": "RNCP37370",
+    "category": "construction-batiment",
+    "slug": "ingenieurs-genie-civil",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/F1106"
+  },
+  {
+    "title": "Manipulateurs en électroradiologie",
+    "rome_code": "J1306",
+    "rncp": "RNCP14590",
+    "category": "sante",
+    "slug": "manipulateurs-radiologie",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/J1306"
+  },
+  {
+    "title": "Diététiciens et nutritionnistes",
+    "rome_code": "J1402",
+    "rncp": "RNCP4777",
+    "category": "sante",
+    "slug": "dieteticiens-nutritionnistes",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/J1402"
+  },
+  {
+    "title": "Conducteurs de trains",
+    "rome_code": "N4301",
+    "rncp": "RNCP31087",
+    "category": "transport-logistique",
+    "slug": "conducteurs-trains",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/N4301"
+  },
+  {
+    "title": "Contrôleurs aériens",
+    "rome_code": "N2104",
+    "rncp": "RNCP4992",
+    "category": "transport-logistique",
+    "slug": "controleurs-aeriens",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/N2104"
+  },
+  {
+    "title": "Pilotes de ligne",
+    "rome_code": "N2101",
+    "rncp": "RNCP28554",
+    "category": "transport-logistique",
+    "slug": "pilotes-ligne",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/N2101"
+  },
+  {
+    "title": "Livreurs et coursiers",
+    "rome_code": "N4105",
+    "rncp": "RNCP31087",
+    "category": "transport-logistique",
+    "slug": "livreurs-coursiers",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/N4105"
+  },
+  {
+    "title": "Responsables HSE (hygiène, sécurité, environnement)",
+    "rome_code": "H1302",
+    "rncp": "RNCP36389",
+    "category": "industrie",
+    "slug": "responsables-hse",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/H1302"
+  },
+  {
+    "title": "Techniciens de l'énergie nucléaire",
+    "rome_code": "H1503",
+    "rncp": "RNCP35585",
+    "category": "industrie",
+    "slug": "techniciens-nucleaire",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/H1503"
+  },
+  {
+    "title": "Chefs de produit marketing",
+    "rome_code": "M1703",
+    "rncp": "RNCP35206",
+    "category": "support-entreprise",
+    "slug": "chefs-produit-marketing",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1703"
+  },
+  {
+    "title": "Acheteurs et approvisionneurs",
+    "rome_code": "M1101",
+    "rncp": "RNCP34198",
+    "category": "support-entreprise",
+    "slug": "acheteurs-approvisionneurs",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1101"
+  },
+  {
+    "title": "Bibliothécaires et documentalistes",
+    "rome_code": "K1601",
+    "rncp": "RNCP34737",
+    "category": "services-collectivite",
+    "slug": "bibliothecaires-documentalistes",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K1601"
+  },
+  {
+    "title": "Moniteurs d'auto-école",
+    "rome_code": "K2110",
+    "rncp": "RNCP36612",
+    "category": "services-collectivite",
+    "slug": "moniteurs-auto-ecole",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K2110"
+  },
+  {
+    "title": "Éducateurs de jeunes enfants",
+    "rome_code": "K1202",
+    "rncp": "RNCP37679",
+    "category": "services-collectivite",
+    "slug": "educateurs-jeunes-enfants",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/K1202"
+  },
+  {
+    "title": "Responsables de la sécurité informatique (RSSI)",
+    "rome_code": "M1802",
+    "rncp": "RNCP36399",
+    "category": "informatique-telecoms",
+    "slug": "rssi",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/M1802"
+  },
+  {
+    "title": "Technico-commerciaux",
+    "rome_code": "D1407",
+    "rncp": "RNCP35801",
+    "category": "commerce-vente",
+    "slug": "technico-commerciaux",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/D1407"
+  },
+  {
+    "title": "Fleuristes",
+    "rome_code": "D1209",
+    "rncp": "RNCP601",
+    "category": "commerce-vente",
+    "slug": "fleuristes",
+    "url": "https://candidat.francetravail.fr/metierscope/fiche-metier/D1209"
+  }
+]
